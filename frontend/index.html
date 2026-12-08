@@ -1,0 +1,428 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ShoreCast AI | Coastal Trip Planner</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    
+<!-- NAVBAR -->
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="#">
+            🌊 ShoreCast <span>AI</span>
+        </a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="#">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#beachesContainer">Explore Beaches</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#conditions-section">Live Conditions</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#placesContainer">Nearby Places</a>
+                </li>
+
+                <li class="nav-item ms-lg-3">
+                    <a class="btn btn-light rounded-pill px-4"
+                       href="#beachesContainer">
+                        Explore Now
+                    </a>
+                </li>
+
+            </ul>
+        </div>
+
+    </div>
+</nav>
+
+<!-- HERO SECTION --><!-- HERO SECTION -->
+<section class="hero-section">
+    <div class="hero-overlay"></div>
+
+    <div class="container hero-content">
+        <div class="hero-tag">
+            🌊 YOUR SMART COASTAL COMPANION
+        </div>
+
+        <h1>
+            Discover the Coast.<br>
+            Experience the <span>Perfect Escape.</span>
+        </h1>
+
+        <p class="hero-description">
+            Explore beautiful beaches, monitor live weather and
+            ocean conditions, and discover amazing places for your
+            next coastal adventure.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#beachesContainer" class="btn btn-primary btn-lg">
+                Explore Beaches →
+            </a>
+
+            <a href="#conditions-section" class="btn btn-outline-light btn-lg">
+                View Live Conditions
+            </a>
+        </div>
+
+        <div class="hero-note">
+            ☀️ Discover destinations · 🌊 Check conditions · 🧳 Plan smarter
+        </div>
+    </div>
+</section>
+
+<!-- FEATURES SECTION -->
+<section class="features-section">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <h2>Explore ShoreCast AI</h2>
+            <p>Everything you need for a smarter coastal journey.</p>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-6 col-lg-3">
+                <div class="feature-card">
+                    <div class="feature-icon">🏖️</div>
+                    <h4>Beach Explorer</h4>
+                    <p>Discover beautiful beaches and coastal destinations.</p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="feature-card">
+                    <div class="feature-icon">🌤️</div>
+                    <h4>Live Conditions</h4>
+                    <p>Check weather and ocean conditions at beaches.</p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="feature-card">
+                    <div class="feature-icon">🌊</div>
+                    <h4>Beach Suitability</h4>
+                    <p>View preliminary beach suitability scores.</p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="feature-card">
+                    <div class="feature-icon">🧳</div>
+                    <h4>Smart Trip Planner</h4>
+                    <p>Organize your coastal trips and activities.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+    
+<!-- PLAN YOUR COASTAL TRIP SECTION -->
+<section class="trip-planner-section" id="trip-planner">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <span class="trip-tag">AI POWERED TRIP PLANNER</span>
+            <h2>Plan Your Coastal Trip</h2>
+            <p>Tell us your preferences and discover your perfect coastal getaway.</p>
+        </div>
+
+        <div class="trip-planner-card">
+
+            <form id="tripPlannerForm">
+
+                <div class="row g-4">
+
+                    <div class="col-md-6">
+                        <label for="startingLocation" class="form-label">
+                            Starting Location
+                        </label>
+                        <input
+                            type="text"
+                            class="form-control"
+                            id="startingLocation"
+                            placeholder="e.g. Pune"
+                            required>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="tripBudget" class="form-label">
+                            Total Budget (₹)
+                        </label>
+                        <input
+                            type="number"
+                            class="form-control"
+                            id="tripBudget"
+                            placeholder="e.g. 15000"
+                            min="1"
+                            required>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="tripDays" class="form-label">
+                            Trip Duration
+                        </label>
+                        <select class="form-select" id="tripDays" required>
+                            <option value="">Select number of days</option>
+                            <option value="1">1 Day</option>
+                            <option value="2">2 Days</option>
+                            <option value="3">3 Days</option>
+                            <option value="4">4 Days</option>
+                            <option value="5">5 Days</option>
+                            <option value="6">6 Days</option>
+                            <option value="7">7 Days</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="travellers" class="form-label">
+                            Number of Travellers
+                        </label>
+                        <select class="form-select" id="travellers" required>
+                            <option value="">Select travellers</option>
+                            <option value="1">1 Person</option>
+                            <option value="2">2 People</option>
+                            <option value="3">3 People</option>
+                            <option value="4">4 People</option>
+                            <option value="5">5 People</option>
+                            <option value="6">6 People</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="text-center mt-4">
+                    <button type="submit" class="btn trip-submit-btn">
+                        Find My Perfect Trip
+                    </button>
+                </div>
+
+            </form>
+
+            <div id="tripPlannerResult" class="mt-4"></div>
+
+        </div>
+    </div>
+</section>
+
+<!-- BEACH EXPLORER SECTION -->
+<section class="beach-section">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <h2>Explore Beautiful Beaches</h2>
+            <p>Discover coastal destinations with ShoreCast AI.</p>
+        </div>
+
+        <!-- Beach data will appear here -->
+        <div class="row g-4" id="beachesContainer">
+
+            <div class="col-12 text-center">
+                <p>Loading beaches...</p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- DISCOVER NEARBY PLACES SECTION -->
+<section class="places-section">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <h2>Discover Nearby Places</h2>
+            <p>Explore hotels, restaurants and attractions near your favourite beach.</p>
+        </div>
+
+        <div class="text-center mb-4">
+            <label for="placesBeachSelect" class="form-label fw-bold">
+                Select Beach
+            </label>
+
+            <select id="placesBeachSelect" class="form-select w-50 mx-auto">
+                <option value="">Select a beach</option>
+            </select>
+        </div>
+
+        <div class="text-center mb-4">
+            <button class="btn btn-primary m-1 place-filter active" data-type="all">
+                All Places
+            </button>
+
+            <button class="btn btn-outline-primary m-1 place-filter" data-type="hotel">
+                Hotels
+            </button>
+
+            <button class="btn btn-outline-primary m-1 place-filter" data-type="restaurant">
+                Restaurants
+            </button>
+
+            <button class="btn btn-outline-primary m-1 place-filter" data-type="attraction">
+                Attractions
+            </button>
+        </div>
+
+        <div class="row g-4" id="placesContainer">
+            <div class="col-12 text-center">
+                <p>Select a beach to view nearby places.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+<!-- LIVE BEACH CONDITIONS SECTION -->
+<section class="conditions-section" id="conditions-section">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2>Live Beach Conditions</h2>
+            <p>Check the latest weather and marine conditions.</p>
+        </div>
+
+        <div class="text-center">
+            <div class="mb-3">
+    <label class="form-label fw-bold">
+        Select Beach
+    </label>
+
+    <select id="conditionsBeachSelect"
+        class="form-select w-50 mx-auto">
+
+    <option value="">Select a beach</option>
+
+</select>
+</div>
+            <button class="btn btn-primary" id="loadConditionsBtn">
+                Check Live Conditions
+            </button>
+        </div>
+
+        <div id="conditionsContainer" class="row g-4 mt-4">
+        </div>
+    </div>
+</section>
+<!-- BEACH DETAILS MODAL -->
+<div class="modal fade" id="beachDetailsModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title" id="modalBeachName">
+                    Beach Details
+                </h5>
+
+                <button type="button"
+                    class="btn-close"
+                    data-bs-dismiss="modal">
+                </button>
+            </div>
+
+            <div class="modal-body" id="modalBeachDetails">
+                Loading beach information...
+            </div>
+            <div id="suitabilityResult" class="px-3 pb-3"></div>
+           <div class="modal-footer">
+    <button
+        type="button"
+        class="btn btn-secondary"
+        data-bs-dismiss="modal">
+        Close
+    </button>
+
+    <button
+        type="button"
+        class="btn btn-success"
+        id="checkSuitabilityBtn">
+        🌊 Check Suitability
+    </button>
+</div>
+
+        </div>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="shorecast-footer">
+    <div class="container">
+        <div class="row g-4">
+
+            <div class="col-md-5">
+                <h3>🌊 ShoreCast <span>AI</span></h3>
+                <p>
+                    Discover beautiful beaches, explore coastal
+                    destinations and make smarter travel decisions
+                    with intelligent beach insights.
+                </p>
+            </div>
+
+            <div class="col-md-3">
+                <h5>Quick Links</h5>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#beachesContainer">Explore Beaches</a></li>
+                    <li><a href="#conditions-section">Live Conditions</a></li>
+                    <li><a href="#placesContainer">Nearby Places</a></li>
+                </ul>
+            </div>
+
+            <div class="col-md-4">
+                <h5>Explore Smarter</h5>
+                <p>
+                    Your coastal companion for beach discovery,
+                    environmental insights and trip inspiration.
+                </p>
+            </div>
+
+        </div>
+
+        <hr>
+
+        <div class="text-center footer-bottom">
+            © 2026 ShoreCast AI. All Rights Reserved.
+            <p>Discover the Coast. Experience the Perfect Escape.</p>
+        </div>
+    </div>
+</footer>
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JavaScript -->
+    <script src="js/script.js?v=3"></script>
+
+</body>
+</html>
