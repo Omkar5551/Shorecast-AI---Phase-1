@@ -1,0 +1,1369 @@
+
+/* =========================================
+   SHORECAST AI - PREMIUM WEBSITE STYLES
+   Bootstrap 5.3.3 Compatible
+========================================= */
+
+/* 1. GLOBAL SETTINGS */
+:root {
+    --ocean: #087E8B;
+    --ocean-dark: #05636D;
+    --navy: #123047;
+    --navy-light: #153B50;
+    --teal: #247B8A;
+    --gold: #F4B942;
+    --sand: #F7F5EF;
+    --white: #FFFFFF;
+    --text: #334B5C;
+    --muted: #71818C;
+    --border: #E2EEEE;
+    --shadow: 0 8px 25px rgba(18, 48, 71, 0.08);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: var(--sand);
+    color: var(--text);
+    overflow-x: hidden;
+}
+
+section h2 {
+    color: var(--navy);
+    font-weight: 800;
+    letter-spacing: -0.6px;
+}
+
+section h2 + p {
+    color: var(--muted);
+}
+
+/* 2. NAVBAR */
+.navbar {
+    background: linear-gradient(135deg, #153B50, #247B8A) !important;
+    padding: 16px 0;
+    box-shadow: 0 4px 18px rgba(21, 59, 80, 0.20);
+    border-bottom: 1px solid rgba(255,255,255,0.15);
+    position: sticky;
+    top: 0;
+    z-index: 1030;
+}
+
+.navbar-brand {
+    color: white !important;
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+.navbar-brand span {
+    color: var(--gold);
+}
+
+.navbar-nav {
+    gap: 12px;
+}
+
+.navbar-nav .nav-link {
+    color: white !important;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 10px 14px !important;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    background: rgba(255,255,255,0.16);
+}
+
+.navbar-toggler {
+    border: 1px solid rgba(255,255,255,0.5);
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+/* 3. BUTTONS */
+.btn-primary {
+    background: var(--ocean);
+    border-color: var(--ocean);
+}
+
+.btn-primary:hover {
+    background: var(--ocean-dark);
+    border-color: var(--ocean-dark);
+}
+
+.btn-light {
+    color: var(--navy);
+    font-weight: 600;
+}
+
+/* 4. HERO SECTION */
+.hero,
+.hero-section {
+    min-height: 620px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    color: white;
+    background:
+        linear-gradient(
+            110deg,
+            rgba(7, 35, 55, 0.92) 0%,
+            rgba(5, 99, 109, 0.78) 48%,
+            rgba(8, 126, 139, 0.25) 100%
+        ),
+        url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=2000&q=85")
+        center / cover no-repeat;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    background: linear-gradient(
+        180deg,
+        transparent 65%,
+        rgba(7, 35, 55, 0.35)
+    );
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 1000px;
+    padding: 90px 20px;
+    color: white;
+}
+
+.hero-tag {
+    display: inline-block;
+    color: var(--gold);
+    font-size: 12px;
+    font-weight: 750;
+    letter-spacing: 1.5px;
+    padding: 10px 18px;
+    margin-bottom: 20px;
+    border: 1px solid rgba(255,255,255,0.35);
+    border-radius: 30px;
+    background: rgba(255,255,255,0.12);
+    backdrop-filter: blur(10px);
+}
+
+.hero-content h1 {
+    max-width: 850px;
+    font-size: clamp(42px, 6vw, 68px);
+    line-height: 1.12;
+    font-weight: 850;
+    letter-spacing: -2px;
+    color: white;
+    margin: 22px 0;
+    text-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+
+.hero-content h1 span {
+    color: #FFD166;
+}
+
+.hero-description,
+.hero-content p {
+    max-width: 650px;
+    font-size: 18px;
+    line-height: 1.8;
+    color: rgba(255,255,255,0.88);
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.hero-content .btn {
+    border-radius: 30px;
+    padding: 14px 28px;
+    font-weight: 750;
+    transition: all 0.3s ease;
+}
+
+.hero-content .btn-primary {
+    background: var(--gold);
+    border-color: var(--gold);
+    color: var(--navy);
+}
+
+.hero-content .btn-primary:hover {
+    background: #FFD166;
+    border-color: #FFD166;
+    transform: translateY(-4px);
+}
+
+.hero-content .btn-outline-light:hover {
+    background: white;
+    color: var(--ocean);
+    transform: translateY(-4px);
+}
+
+.hero-note {
+    color: rgba(255,255,255,0.75);
+    font-size: 13px;
+    margin-top: 25px;
+}
+
+/* 5. FEATURES SECTION */
+.features-section {
+    padding: 95px 0;
+    
+}
+
+.features-section h2 {
+    font-size: clamp(30px, 4vw, 42px);
+    font-weight: 850;
+}
+
+.features-section .section-subtitle,
+.features-section .text-center p {
+    color: var(--muted);
+    font-size: 16px;
+}
+
+.feature-card {
+    position: relative;
+    height: 100%;
+    padding: 35px 27px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    text-align: center;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+    transition: all 0.35s ease;
+}
+
+.feature-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    background: var(--feature-color, var(--ocean));
+}
+
+.feature-card:hover {
+    transform: translateY(-9px);
+    box-shadow: 0 18px 40px rgba(18,48,71,0.13);
+    border-color: #CDE5E2;
+}
+
+.feature-icon {
+    width: 75px;
+    height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 22px;
+    border-radius: 22px;
+    background: var(--feature-bg, #E5F4F3);
+    font-size: 34px;
+    transition: transform 0.35s ease;
+}
+
+.feature-card:hover .feature-icon {
+    transform: scale(1.1) rotate(-5deg);
+}
+
+.feature-card h4 {
+    color: var(--navy);
+    font-size: 20px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.feature-card p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+.feature-card:nth-child(1) {
+    --feature-color: #087E8B;
+    --feature-bg: #E2F4F2;
+}
+
+.feature-card:nth-child(2) {
+    --feature-color: #E5A52E;
+    --feature-bg: #FFF4DC;
+}
+
+.feature-card:nth-child(3) {
+    --feature-color: #3284BD;
+    --feature-bg: #E6F2FB;
+}
+
+.feature-card:nth-child(4) {
+    --feature-color: #8B72C9;
+    --feature-bg: #F0EBFB;
+}
+
+/* 6. BEACH EXPLORER */
+.beach-section {
+    padding: 100px 0;
+    
+}
+
+.beach-section h2 {
+    font-size: clamp(32px, 4vw, 44px);
+    font-weight: 850;
+    color: var(--navy);
+}
+
+.beach-section .text-center > p {
+    color: #657D89;
+    font-size: 16px;
+    margin-top: 12px;
+}
+
+.beach-card {
+    position: relative;
+    height: 100%;
+    overflow: hidden;
+    background: white;
+    border: 1px solid #E1EEEB;
+    border-radius: 24px;
+    box-shadow: 0 10px 30px rgba(16,53,75,0.08);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.beach-card:hover {
+    transform: translateY(-9px);
+    box-shadow: 0 20px 42px rgba(8,126,139,0.16);
+}
+
+.beach-image,
+.beach-card img {
+    width: 100%;
+    height: 260px;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.6s ease;
+}
+
+.beach-card:hover .beach-image,
+.beach-card:hover img {
+    transform: scale(1.06);
+}
+
+.beach-card-content {
+    position: relative;
+    padding: 25px;
+    background: white;
+}
+
+.beach-card-content .badge {
+    display: inline-block;
+    background: #E4F4F1 !important;
+    color: var(--ocean) !important;
+    border: 1px solid #CCE8E2;
+    padding: 8px 13px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 750;
+    letter-spacing: 0.6px;
+}
+
+.beach-card-content h4,
+.beach-card h5 {
+    color: var(--navy);
+    font-size: 22px;
+    font-weight: 800;
+    margin: 17px 0 10px;
+}
+
+.beach-card-content p,
+.beach-card p {
+    color: #6B808B;
+    font-size: 14px;
+    line-height: 1.75;
+}
+
+.beach-card-content .btn {
+    background: linear-gradient(110deg, var(--ocean), #075C70);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 12px 18px;
+    font-weight: 700;
+    margin-top: 12px;
+    transition: all 0.25s ease;
+}
+
+.beach-card-content .btn:hover {
+    background: linear-gradient(110deg, #075C70, var(--navy));
+    transform: translateY(-2px);
+}
+
+/* 7. NEARBY PLACES */
+.places-section {
+    padding: 90px 0;
+    
+}
+
+.places-section h2 {
+    font-size: clamp(30px, 4vw, 42px);
+    font-weight: 800;
+    color: var(--navy);
+}
+
+.places-section .text-center > p {
+    color: #425D6B;
+    font-size: 16px;
+}
+
+/* Places container */
+#placesContainer {
+    max-width: 700px;
+    margin: 0 auto !important;
+    padding: 2px 10px !important;
+}
+
+#placesContainer .col-12 {
+    padding: 0;
+}
+
+#placesContainer p {
+    margin: 0;
+    line-height: 1.2;
+}
+
+#placesContainer h2,
+#placesContainer h3 {
+    color: var(--navy);
+    font-weight: 800;
+}
+
+#placesContainer .section-subtitle {
+    color: #617887;
+    font-size: 1rem;
+}
+
+#placesBeachSelect,
+#placesContainer select {
+    width: 100%;
+    max-width: 500px;
+    min-height: 55px;
+    border: 1px solid #C9DFE2;
+    border-radius: 12px;
+    padding: 12px 16px;
+    background: white;
+    color: var(--navy);
+    font-weight: 600;
+    box-shadow: 0 4px 14px rgba(18,48,71,0.05);
+}
+
+#placesBeachSelect:focus,
+#placesContainer select:focus {
+    border-color: var(--ocean);
+    box-shadow: 0 0 0 4px rgba(8,126,139,0.13);
+}
+
+.place-filter,
+#placesContainer .btn {
+    border-radius: 25px;
+    padding: 10px 22px;
+    font-size: 14px;
+    font-weight: 650;
+    transition: all 0.25s ease;
+}
+
+.place-filter:hover {
+    transform: translateY(-2px);
+}
+
+.place-card,
+#placesContainer .place-card {
+    height: 100%;
+    min-height: 235px;
+    padding: 25px;
+    background: white;
+    border: 1px solid #E1EBEC;
+    border-radius: 20px;
+    box-shadow: var(--shadow);
+    transition: all 0.3s ease;
+}
+
+.place-card:hover,
+#placesContainer .place-card:hover {
+    transform: translateY(-7px);
+    border-color: #B5DADD;
+    box-shadow: 0 16px 35px rgba(8,126,139,0.15);
+}
+
+.place-card h4,
+.place-card h5 {
+    color: var(--navy);
+    font-weight: 750;
+    margin: 16px 0 12px;
+}
+
+.place-card p {
+    color: #617887;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.place-type,
+#placesContainer .place-type {
+    display: inline-block;
+    background: #E3F5F4;
+    color: var(--ocean-dark);
+    padding: 7px 14px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 750;
+    letter-spacing: 0.7px;
+    text-transform: uppercase;
+}
+
+/* 8. LIVE BEACH CONDITIONS */
+.conditions-section,
+#conditions-section {
+    position: relative;
+    padding: 90px 0;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 5% 10%, rgba(8,126,139,0.12), transparent 35%),
+        radial-gradient(circle at 95% 90%, rgba(244,185,66,0.13), transparent 30%),
+        linear-gradient(135deg, #DCEAF0, #F4F6F7 50%, #C9DFE7);
+}
+
+.conditions-section h2,
+#conditions-section h2,
+#conditions-section h3 {
+    color: #153B50;
+    font-size: clamp(30px, 4vw, 42px);
+    font-weight: 800;
+}
+
+.conditions-section .text-center > p,
+#conditions-section p {
+    color: #425D6B;
+    font-size: 16px;
+}
+
+#loadConditionsBtn {
+    background: var(--gold);
+    color: var(--navy);
+    border: none;
+    border-radius: 30px;
+    padding: 13px 30px;
+    font-weight: 750;
+    box-shadow: 0 7px 20px rgba(0,0,0,0.15);
+    transition: all 0.3s ease;
+}
+
+#loadConditionsBtn:hover {
+    background: #FFD166;
+    transform: translateY(-3px);
+}
+
+.condition-card,
+#conditions-section .condition-card {
+    position: relative;
+    height: 100%;
+    min-height: 155px;
+    padding: 25px 22px;
+    text-align: center;
+    background: linear-gradient(145deg, white, #F5FBFB);
+    border: 1px solid #DCEBED;
+    border-radius: 20px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+#conditions-section .condition-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, var(--ocean), #45C5BD, var(--gold));
+}
+
+.condition-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 32px rgba(8,126,139,0.13);
+}
+
+.condition-card h5 {
+    color: var(--navy);
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.condition-value,
+#conditions-section .condition-value {
+    color: var(--ocean);
+    font-size: clamp(25px, 3vw, 34px);
+    font-weight: 800;
+    line-height: 1.3;
+    margin: 12px 0 6px;
+}
+
+.condition-label,
+#conditions-section .condition-label {
+    color: #526B7A;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+}
+
+.condition-card i {
+    color: var(--ocean);
+    font-size: 1.5rem;
+}
+
+/* 9. BEACH DETAILS MODAL */
+#beachDetailsModal .modal-content {
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 15px 45px rgba(18,48,71,0.2);
+}
+
+#beachDetailsModal .modal-header {
+    background: var(--navy);
+    color: white;
+    padding: 22px 25px;
+    border-bottom: none;
+}
+
+#beachDetailsModal .modal-title {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+#beachDetailsModal .btn-close {
+    filter: invert(1);
+}
+
+#beachDetailsModal .modal-body {
+    padding: 25px;
+    color: var(--text);
+    line-height: 1.8;
+}
+
+#beachDetailsModal .modal-footer {
+    padding: 18px 25px;
+    background: var(--sand);
+    border-top: 1px solid var(--border);
+}
+
+#beachDetailsModal .modal-footer .btn {
+    border-radius: 25px;
+    padding: 10px 22px;
+    font-weight: 600;
+}
+
+#checkSuitabilityBtn {
+    background: var(--ocean);
+    border-color: var(--ocean);
+}
+
+#checkSuitabilityBtn:hover {
+    background: var(--ocean-dark);
+    border-color: var(--ocean-dark);
+}
+
+#suitabilityResult {
+    color: var(--navy);
+    line-height: 1.7;
+}
+
+/* 10. BEACH SUITABILITY RESULT */
+.suitability-card {
+    background: #F0F9F8;
+    border: 1px solid #D6EAE7;
+    border-radius: 18px;
+    padding: 25px;
+    text-align: center;
+}
+
+.suitability-heading {
+    color: var(--navy);
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.suitability-score {
+    margin: 18px 0 8px;
+    color: var(--ocean);
+}
+
+.suitability-score span {
+    font-size: 54px;
+    font-weight: 800;
+}
+
+.suitability-score small {
+    font-size: 19px;
+    color: var(--muted);
+}
+
+.suitability-category {
+    display: inline-block;
+    background: var(--ocean);
+    color: white;
+    padding: 7px 20px;
+    border-radius: 25px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.suitability-progress {
+    height: 10px;
+    background: #DCE9E7;
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 22px 0;
+}
+
+.suitability-progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--ocean), #42B8A8);
+    border-radius: 20px;
+    transition: width 0.6s ease;
+}
+
+.suitability-explanation {
+    color: var(--text);
+    line-height: 1.7;
+}
+
+.suitability-disclaimer {
+    color: var(--muted);
+    font-size: 12px;
+    margin-bottom: 0;
+}
+
+/* 11. TRIP PLANNER */
+.trip-planner-section {
+    padding: 85px 0;
+    background: #F3F6F8;
+}
+
+.trip-tag {
+    display: inline-block;
+    color: #138477;
+    background: #E1F1EE;
+    padding: 8px 18px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.trip-planner-section h2 {
+    color: #102F43;
+    font-size: 36px;
+    font-weight: 750;
+    margin-bottom: 12px;
+}
+
+.trip-planner-section .text-center > p {
+    color: #647583;
+    font-size: 16px;
+}
+
+.trip-planner-card {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 40px;
+    background: white;
+    border: 1px solid #E2E9ED;
+    border-radius: 18px;
+    box-shadow: 0 15px 40px rgba(16,47,67,0.08);
+}
+
+.trip-planner-card .form-label {
+    color: #18384C;
+    font-weight: 650;
+    margin-bottom: 9px;
+}
+
+.trip-planner-card .form-control,
+.trip-planner-card .form-select {
+    min-height: 50px;
+    border: 1px solid #D7E0E6;
+    border-radius: 9px;
+    color: #18384C;
+    background-color: white;
+}
+
+.trip-planner-card .form-control:focus,
+.trip-planner-card .form-select:focus {
+    border-color: #138477;
+    box-shadow: 0 0 0 3px rgba(19,132,119,0.12);
+}
+
+.trip-submit-btn {
+    background: #123C50;
+    color: white;
+    padding: 14px 32px;
+    border-radius: 9px;
+    font-weight: 650;
+    border: none;
+    transition: 0.25s ease;
+}
+
+.trip-submit-btn:hover {
+    background: #138477;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* 12. FOOTER */
+footer,
+.shorecast-footer {
+    position: relative;
+    background: linear-gradient(135deg, #102D43, #123F55 55%, #075D68);
+    color: white;
+    padding: 55px 25px 22px;
+    margin-top: 0;
+    overflow: hidden;
+    border-top: 4px solid #25B8B0;
+}
+
+footer::before {
+    content: "";
+    position: absolute;
+    top: -120px;
+    right: -80px;
+    width: 300px;
+    height: 300px;
+    background: rgba(69,197,189,0.12);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+footer::after {
+    content: "";
+    position: absolute;
+    bottom: -160px;
+    left: -90px;
+    width: 320px;
+    height: 320px;
+    background: rgba(244,185,66,0.08);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+footer .container {
+    position: relative;
+    z-index: 1;
+}
+
+footer h3,
+footer h4,
+footer h5,
+.shorecast-footer h3,
+.shorecast-footer h5 {
+    color: white;
+    font-weight: 750;
+    margin-bottom: 18px;
+}
+
+footer h3 span,
+.shorecast-footer h3 span {
+    color: var(--gold);
+}
+
+footer p,
+.shorecast-footer p {
+    color: #C5DCE3;
+    line-height: 1.8;
+    font-size: 0.94rem;
+}
+
+footer ul,
+.shorecast-footer ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+footer ul li,
+.shorecast-footer li {
+    margin-bottom: 11px;
+}
+
+footer a,
+.shorecast-footer a {
+    color: #C5DCE3;
+    text-decoration: none;
+    transition: color 0.25s ease, padding-left 0.25s ease;
+}
+
+footer a:hover,
+.shorecast-footer a:hover {
+    color: #45C5BD;
+    padding-left: 4px;
+}
+
+footer hr,
+.shorecast-footer hr {
+    border-color: rgba(255,255,255,0.2);
+    margin: 30px 0 20px;
+}
+
+footer .copyright,
+footer small,
+.footer-bottom {
+    color: #A9C5CE;
+    font-size: 0.85rem;
+}
+
+.footer-bottom p {
+    color: var(--gold);
+    margin-top: 8px;
+}
+
+footer .social-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    margin-right: 8px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.1);
+    color: white;
+}
+
+footer .social-links a:hover {
+    background: #45C5BD;
+    color: var(--navy);
+    transform: translateY(-4px);
+    padding-left: 0;
+}
+
+/* 13. SECTION TITLE */
+.section-title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    color: #153B50;
+    font-weight: 800;
+}
+
+.section-title i {
+    color: var(--teal);
+    font-size: 30px;
+}
+
+/* 14. RESPONSIVE DESIGN */
+@media (max-width: 991px) {
+    .navbar {
+        padding: 12px 15px;
+    }
+
+    .navbar-collapse {
+        background: linear-gradient(135deg, #153B50, #247B8A);
+        padding: 15px;
+        margin-top: 12px;
+        border-radius: 12px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+
+    .navbar-nav {
+        gap: 5px;
+    }
+
+    .navbar-nav .nav-link {
+        padding: 12px 15px !important;
+        margin-bottom: 3px;
+    }
+
+    .navbar-brand {
+        font-size: 22px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero,
+    .hero-section {
+        min-height: 550px;
+        background-position: center;
+    }
+
+    .hero-content {
+        padding: 75px 20px;
+    }
+
+    .hero-content h1 {
+        letter-spacing: -1px;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+    }
+
+    .features-section,
+    .beach-section,
+    .places-section,
+    .conditions-section {
+        padding: 65px 0;
+    }
+
+    .feature-card {
+        padding: 28px 20px;
+    }
+
+    #placesContainer {
+        padding: 40px 15px !important;
+    }
+
+    #placesContainer .place-card {
+        padding: 18px;
+    }
+
+    #placesContainer .btn {
+        margin-bottom: 7px;
+    }
+
+    #conditions-section .condition-card {
+        min-height: 135px;
+        padding: 20px 16px;
+    }
+
+    #conditions-section .condition-value {
+        font-size: 1.65rem;
+    }
+
+    footer,
+    .shorecast-footer {
+        padding: 40px 18px 20px;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero,
+    .hero-section {
+        min-height: 550px;
+    }
+
+    .hero-content {
+        padding: 60px 15px;
+    }
+
+    .hero-content h1 {
+        font-size: 38px;
+    }
+
+    .hero-description,
+    .hero-content p {
+        font-size: 15px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    .beach-section {
+        padding: 70px 0;
+    }
+
+    .beach-image {
+        height: 220px;
+    }
+
+    .beach-card-content {
+        padding: 21px;
+    }
+
+    .place-filter {
+        padding: 9px 17px;
+        font-size: 12px;
+    }
+
+    #placesBeachSelect {
+        width: 100% !important;
+    }
+
+    .condition-card {
+        min-height: 130px;
+        padding: 22px 12px;
+    }
+
+    .trip-planner-section {
+        padding: 55px 0;
+    }
+
+    .trip-planner-section h2 {
+        font-size: 28px;
+    }
+
+    .trip-planner-card {
+        padding: 22px;
+    }
+
+    .trip-submit-btn {
+        width: 100%;
+    }
+}
+
+
+/* =================================
+   SHORECAST AI - TRIP RESULTS UI
+================================= */
+
+.trip-result-card {
+    background: #ffffff;
+    border: 1px solid #dce7eb;
+    border-radius: 18px;
+    padding: 28px;
+    margin-top: 30px;
+    box-shadow: 0 8px 25px rgba(7, 59, 76, 0.08);
+}
+
+.trip-result-card h3 {
+    color: #073b4c;
+    font-weight: 800;
+    margin-bottom: 22px;
+}
+
+.trip-result-card h4 {
+    color: #073b4c;
+    font-weight: 700;
+    margin: 22px 0 15px;
+}
+
+.trip-result-card h5 {
+    color: #087e8b;
+    font-weight: 700;
+}
+
+.trip-result-card hr {
+    border-color: #dce7eb;
+    margin: 25px 0;
+}
+
+.trip-destination-banner {
+    background: linear-gradient(135deg, #073b4c, #087e8b);
+    color: white;
+    border-radius: 14px;
+    padding: 24px;
+    margin-bottom: 24px;
+}
+
+.trip-destination-banner h4,
+.trip-destination-banner p {
+    color: white;
+}
+
+.trip-destination-banner img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.trip-info-card {
+    background: #f1f8fa;
+    border: 1px solid #dcebef;
+    border-radius: 12px;
+    padding: 18px;
+    height: 100%;
+}
+
+.trip-info-card .info-label {
+    color: #58717b;
+    font-size: 13px;
+    margin-bottom: 7px;
+}
+
+.trip-info-card .info-value {
+    color: #073b4c;
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.trip-result-section {
+    margin-top: 28px;
+}
+
+.trip-result-section > h4 {
+    border-left: 4px solid #087e8b;
+    padding-left: 12px;
+}
+
+.trip-recommendation-card {
+    background: #f7fafb;
+    border: 1px solid #e1eaed;
+    border-radius: 12px;
+    padding: 18px;
+    height: 100%;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.trip-recommendation-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(7, 59, 76, 0.09);
+}
+
+.day-itinerary {
+    background: #f4f9fa;
+    border-left: 4px solid #087e8b;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.day-itinerary p {
+    line-height: 1.7;
+    color: #425b64;
+}
+
+.trip-suitability-score {
+    font-size: 30px;
+    font-weight: 800;
+    color: #087e8b;
+}
+
+@media (max-width: 576px) {
+    .trip-result-card {
+        padding: 17px;
+    }
+
+    .trip-destination-banner {
+        padding: 17px;
+    }
+
+    .trip-destination-banner img {
+        height: 170px;
+    }
+}
+
+/* HOTEL AND RESTAURANT CARD ENHANCEMENTS */
+
+.trip-recommendation-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    min-height: 170px;
+    padding: 22px;
+    border-radius: 14px;
+    transition: all 0.25s ease;
+}
+
+.trip-recommendation-card h5 {
+    margin-bottom: 14px;
+}
+
+.trip-recommendation-card p {
+    margin-bottom: 10px;
+    color: #425b64;
+}
+
+.trip-recommendation-card small {
+    color: #087e8b;
+    font-weight: 600;
+}
+
+/* AI ITINERARY ENHANCEMENTS */
+
+.day-itinerary {
+    padding: 24px;
+    margin-bottom: 20px;
+    border-left: 5px solid #087e8b;
+    background: linear-gradient(135deg, #f4f9fa, #ffffff);
+    box-shadow: 0 4px 12px rgba(7, 59, 76, 0.06);
+}
+
+.day-itinerary h5 {
+    color: #073b4c;
+    font-size: 19px;
+    margin-bottom: 18px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #dce7eb;
+}
+
+.day-itinerary p {
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.day-itinerary p strong {
+    color: #087e8b;
+}
+
+.day-itinerary small {
+    display: inline-block;
+    margin-top: 5px;
+    color: #58717b;
+}
+
+/* COMMON WEBSITE SECTION BACKGROUND */
+
+section:not(#dashboard) {
+    background-color: #eaf4f6 !important;
+}
+
+/* CONSISTENT BACKGROUND FOR ALL NON-DASHBOARD SECTIONS */
+
+section:not(#dashboard) {
+    background-color: #eaf4f6 !important;
+}
+
+/* Keep dashboard unchanged */
+#dashboard {
+    background-color: inherit;
+}
+
+/* COMMON BACKGROUND FOR BEACH AND FEATURES SECTIONS */
+
+/* MATCHED COASTAL SECTION DESIGN */
+
+.beach-section,
+.features-section,
+.trip-planner-section,
+.places-section {
+    position: relative;
+    padding: 90px 0;
+    overflow: hidden;
+
+    background:
+        radial-gradient(circle at 5% 10%, rgba(8,126,139,0.12), transparent 35%),
+        radial-gradient(circle at 95% 90%, rgba(244,185,66,0.13), transparent 30%),
+        linear-gradient(135deg, #DCEAF0, #F4F6F7 50%, #C9DFE7);
+}
